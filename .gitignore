@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.idea/
+.vscode/
+wandb/
+mammoth/data/CIFAR10/
+mammoth/data/MNIST/
+mtt-distillation/data/
+*.tar.gz
