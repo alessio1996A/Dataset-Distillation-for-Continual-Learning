@@ -79,6 +79,10 @@ Il buffer distillato si colloca tra le due baseline:
 
 Senza replay l'accuracy sui task precedenti scende a 0% (catastrophic forgetting). Un buffer di immagini distillate ne recupera una parte, mentre un buffer di immagini reali mantiene i valori più alti. È un piccolo studio su MNIST con un solo seed, quindi i risultati vanno letti come indicativi.
 
+## Presentazione
+
+Le slide del progetto, in italiano, sono in [`docs/Distillation.pptx`](docs/Distillation.pptx).
+
 ## Cosa non è incluso
 
 I dati di CIFAR-10 e MNIST, i log di Weights & Biases e le traiettorie esperte (si rigenerano con `buffer.py`).
