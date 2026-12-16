@@ -78,7 +78,7 @@ Il buffer distillato si colloca tra le due baseline:
 **nessun buffer < buffer distillato < buffer di immagini reali**
 
 Senza replay l'accuracy sui task precedenti scende a 0% (catastrophic forgetting). Un buffer di immagini distillate ne recupera una parte, mentre un buffer di immagini reali mantiene i valori più alti. È un piccolo studio su MNIST con un solo seed, quindi i risultati vanno letti come indicativi.
-<img width="650" height="385" alt="image" src="https://github.com/user-attachments/assets/cb22cc59-6dcd-4b58-884d-cdcb65811a96" />
+<img width="1296" height="768" alt="image" src="https://github.com/user-attachments/assets/c5d1e2ce-b088-48b2-b7c6-aca8339d286e" />
 
 
 ## Presentazione
